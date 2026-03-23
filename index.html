@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les Serveurs d'Hébergement</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <!-- Bibliothèque d'icônes Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <header>
+    <p class="label">Recherche informatique</p>
+    <h1>Les Serveurs d'Hébergement</h1>
+    <p class="sous-titre">Définition · Fonctionnement · Types · Importance</p>
+  </header>
+
+  <nav>
+    <a href="#definition">Définition</a>
+    <a href="#fonctionnement">Fonctionnement</a>
+    <a href="#role">Rôle</a>
+    <a href="#types">Types</a>
+    <a href="#meilleurs">Les meilleurs en 2026</a>
+    <a href="#conclusion">Conclusion</a>
+  </nav>
+
+  <main>
+
+    <!-- Section 1 : Définition -->
+    <section id="definition">
+      <span class="numero">01</span>
+      <h2>Définition</h2>
+      <p>
+        Un <strong>serveur d'hébergement</strong> est un ordinateur puissant connecté en permanence à Internet,
+        dont le rôle est de stocker les fichiers d'un site web (textes, images, vidéos…)
+        et de les envoyer aux visiteurs qui y accèdent depuis leur navigateur.
+      </p>
+      <p>
+        On l'appelle aussi <em>serveur web</em> ou <em>hosting server</em> en anglais.
+        Sans lui, un site web n'existe pas sur Internet : c'est lui qui le rend accessible
+        24h/24, 7j/7.
+      </p>
+    </section>
+
+    <!-- Section 2 : Fonctionnement -->
+    <section id="fonctionnement">
+      <span class="numero">02</span>
+      <h2>Fonctionnement</h2>
+      <p>Le processus se déroule en 4 étapes simples :</p>
+      <ol>
+        <li><strong>L'utilisateur</strong> tape une adresse web dans son navigateur (ex : <em>www.monsite.com</em>).</li>
+        <li><strong>Le DNS</strong> (annuaire d'Internet) traduit ce nom en adresse IP pour trouver le bon serveur.</li>
+        <li><strong>Le serveur</strong> reçoit la demande, cherche les fichiers correspondants et les envoie.</li>
+        <li><strong>Le navigateur</strong> reçoit les fichiers et affiche la page à l'écran.</li>
+      </ol>
+      <p>
+        Ce processus prend généralement moins d'une seconde !
+      </p>
+    </section>
+
+    <!-- Section 3 : Rôle & Importance -->
+    <section id="role">
+      <span class="numero">03</span>
+      <h2>Rôle &amp; Importance dans un projet</h2>
+      <p>
+        Dans tout projet informatique, le serveur d'hébergement joue un rôle <strong>central</strong> :
+      </p>
+      <ul>
+        <li>Il rend le site ou l'application <strong>accessible au monde entier</strong>.</li>
+        <li>Il garantit la <strong>disponibilité</strong> du service (uptime).</li>
+        <li>Il protège les données grâce à des <strong>sauvegardes automatiques</strong>.</li>
+        <li>Il influence directement la <strong>vitesse de chargement</strong> et l'expérience utilisateur.</li>
+        <li>Il est lié à la <strong>sécurité</strong> du projet (pare-feu, certificats SSL…).</li>
+      </ul>
+      <p>
+        Choisir un mauvais hébergeur peut faire échouer un projet même si le code est parfait.
+        C'est une décision stratégique fondamentale.
+      </p>
+    </section>
+
+    <!-- Section 4 : Types de serveurs -->
+    <section id="types">
+      <span class="numero">04</span>
+      <h2>Les différents types de serveurs</h2>
+      <p>Il existe plusieurs types d'hébergement, chacun adapté à des besoins précis :</p>
+
+      <!-- TYPE 1 : Dédié -->
+      <div class="type-bloc">
+        <div class="type-entete">
+          <span class="type-icone"><i class="fa-solid fa-server"></i></span>
+          <div>
+            <h3>Serveur dédié</h3>
+            <span class="tag">Grandes entreprises · Fort trafic</span>
+          </div>
+        </div>
+        <p>Un serveur physique entier est réservé à <strong>un seul client</strong>. Il dispose de toute la puissance (CPU, RAM, stockage) pour lui seul et peut tout configurer à sa guise.</p>
+        <p><strong>✔ Avantages :</strong> performances maximales, sécurité élevée, contrôle total.<br>
+           <strong>✘ Inconvénients :</strong> très coûteux, nécessite des compétences techniques avancées.</p>
+        <p><em>Utilisé par :</em> banques, plateformes de streaming, grands e-commerces.</p>
+      </div>
+
+      <!-- TYPE 2 : Mutualisé -->
+      <div class="type-bloc">
+        <div class="type-entete">
+          <span class="type-icone"><i class="fa-solid fa-users"></i></span>
+          <div>
+            <h3>Serveur mutualisé</h3>
+            <span class="tag">Débutants · Blogs · Petits sites</span>
+          </div>
+        </div>
+        <p>Plusieurs centaines de sites <strong>partagent le même serveur</strong> et ses ressources. L'hébergeur gère tout, le client n'a qu'à déposer son site.</p>
+        <p><strong>✔ Avantages :</strong> très peu cher (dès 3 €/mois), simple, aucune maintenance.<br>
+           <strong>✘ Inconvénients :</strong> ressources partagées (si un voisin surcharge, votre site ralentit), personnalisation limitée.</p>
+        <p><em>Utilisé par :</em> blogs, portfolios, sites d'associations.</p>
+      </div>
+
+      <!-- TYPE 3 : VPS -->
+      <div class="type-bloc">
+        <div class="type-entete">
+          <span class="type-icone"><i class="fa-solid fa-layer-group"></i></span>
+          <div>
+            <h3>Serveur VPS</h3>
+            <span class="tag">Développeurs · PME · Sites en croissance</span>
+          </div>
+        </div>
+        <p>Un serveur physique est divisé en plusieurs <strong>machines virtuelles indépendantes</strong>. Chaque VPS a des ressources garanties et fixes, que les autres utilisateurs ne peuvent pas prendre.</p>
+        <p><strong>✔ Avantages :</strong> ressources dédiées, grande liberté de configuration, bon rapport qualité/prix.<br>
+           <strong>✘ Inconvénients :</strong> nécessite des connaissances en administration Linux, plus cher que le mutualisé.</p>
+        <p><em>Utilisé par :</em> applications web en croissance, serveurs de jeux, projets d'entreprise.</p>
+      </div>
+
+      <!-- TYPE 4 : Cloud -->
+      <div class="type-bloc">
+        <div class="type-entete">
+          <span class="type-icone"><i class="fa-solid fa-cloud"></i></span>
+          <div>
+            <h3>Cloud Hosting</h3>
+            <span class="tag">Startups · Apps modernes · Projets évolutifs</span>
+          </div>
+        </div>
+        <p>L'hébergement est réparti sur un <strong>réseau mondial de serveurs</strong>. Les ressources s'ajustent automatiquement selon le trafic et on paye uniquement ce qu'on consomme.</p>
+        <p><strong>✔ Avantages :</strong> scalabilité automatique, haute disponibilité, déploiement mondial rapide.<br>
+           <strong>✘ Inconvénients :</strong> coût imprévisible, complexité de configuration, dépendance au fournisseur.</p>
+        <p><em>Utilisé par :</em> Netflix, Airbnb, applications mobiles à fort trafic.</p>
+      </div>
+
+      <!-- TYPE 5 : On-Premise -->
+      <div class="type-bloc">
+        <div class="type-entete">
+          <span class="type-icone"><i class="fa-solid fa-building"></i></span>
+          <div>
+            <h3>Serveur local (On-Premise)</h3>
+            <span class="tag">Banques · Hôpitaux · Données sensibles</span>
+          </div>
+        </div>
+        <p>L'organisation possède ses propres serveurs physiques installés <strong>dans ses locaux</strong>. Elle gère tout elle-même : achat, installation, maintenance, sécurité.</p>
+        <p><strong>✔ Avantages :</strong> contrôle total des données, aucune dépendance externe, sécurité maximale.<br>
+           <strong>✘ Inconvénients :</strong> très coûteux à l'achat, nécessite une équipe technique dédiée.</p>
+        <p><em>Utilisé par :</em> hôpitaux, ministères, institutions financières.</p>
+      </div>
+
+      <!-- TYPE 6 : Spécialisé -->
+      <div class="type-bloc">
+        <div class="type-entete">
+          <span class="type-icone"><i class="fa-solid fa-screwdriver-wrench"></i></span>
+          <div>
+            <h3>Hébergement spécialisé</h3>
+            <span class="tag">WordPress · E-commerce · Non-techniciens</span>
+          </div>
+        </div>
+        <p>Hébergement <strong>préconfiguré pour une plateforme précise</strong> (WordPress, Shopify, PrestaShop…). Tout est déjà installé et optimisé, l'utilisateur n'a qu'à créer son contenu.</p>
+        <p><strong>✔ Avantages :</strong> très simple d'utilisation, performances optimisées, support spécialisé.<br>
+           <strong>✘ Inconvénients :</strong> moins flexible, limité à la plateforme prévue, plus cher que le mutualisé.</p>
+        <p><em>Utilisé par :</em> blogs WordPress, boutiques Shopify, sites vitrine de PME.</p>
+      </div>
+
+    </section>
+
+    <!-- Section 5 : Les meilleurs en 2026 -->
+    <section id="meilleurs">
+      <span class="numero">05</span>
+      <h2>Les mieux adaptés en 2026</h2>
+      <p>
+        En 2026, les tendances favorisent le <strong>cloud</strong> et la <strong>simplicité de déploiement</strong>.
+        Voici les solutions les plus utilisées et recommandées :
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Hébergeur</th>
+            <th>Type</th>
+            <th>Points forts</th>
+            <th>Idéal pour</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>AWS (Amazon)</strong></td>
+            <td>Cloud</td>
+            <td>Très complet, mondial</td>
+            <td>Grandes applications</td>
+          </tr>
+          <tr>
+            <td><strong>Google Cloud</strong></td>
+            <td>Cloud</td>
+            <td>IA intégrée, performance</td>
+            <td>Projets innovants</td>
+          </tr>
+          <tr>
+            <td><strong>OVHcloud</strong></td>
+            <td>Cloud / Dédié / VPS</td>
+            <td>Prix abordables, européen</td>
+            <td>PME, étudiants</td>
+          </tr>
+          <tr>
+            <td><strong>Vercel / Netlify</strong></td>
+            <td>Cloud (frontend)</td>
+            <td>Déploiement ultra rapide</td>
+            <td>Sites web modernes</td>
+          </tr>
+          <tr>
+            <td><strong>Hostinger</strong></td>
+            <td>Mutualisé / VPS</td>
+            <td>Très bon rapport qualité/prix</td>
+            <td>Débutants, blogs</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Section 6 : Conclusion -->
+    <section id="conclusion">
+      <span class="numero">06</span>
+      <h2>Conclusion</h2>
+      <p>
+        Les serveurs d'hébergement sont les <strong>piliers invisibles</strong> de tout projet numérique.
+        Sans eux, aucun site, aucune application, aucun service en ligne ne serait possible.
+      </p>
+      <p>
+        Comprendre leurs différences — dédié, mutualisé, VPS, cloud — permet de faire
+        le <strong>bon choix selon ses besoins</strong> : budget, taille du projet, niveau de sécurité requis.
+      </p>
+      <p>
+        En 2026, le cloud s'impose comme la solution dominante grâce à sa <strong>flexibilité</strong>
+        et sa <strong>scalabilité</strong> (capacité à grandir avec le projet). Mais pour un petit site
+        ou un projet d'étudiant, un hébergement mutualisé comme Hostinger reste largement suffisant.
+      </p>
+      <blockquote>
+        "Choisir son hébergement, c'est choisir les fondations de son projet numérique."
+      </blockquote>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Veille technologique</p>
+  </footer>
+
+</body>
+</html>
